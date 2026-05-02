@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Jadwal App</string>
+    <string name="menu_awal">Menu Awal</string>
+    <string name="jadwal_anda">Jadwal Anda</string>
+    <string name="buat_jadwal">Buat jadwal</string>
+    <string name="ubah_jadwal">Ubah jadwal</string>
+    <string name="add_jadwal">Add Jadwal</string>
+    <string name="tidak_ada_jadwal">Tidak ada jadwal dibuat</string>
+    <string name="nama_acara">Nama Acara</string>
+    <string name="dari">Dari</string>
+    <string name="sampai">Sampai</string>
+    <string name="pilih_tanggal">Pilih Tanggal ></string>
+    <string name="batal">Batal</string>
+    <string name="next">Next</string>
+    <string name="simpan">Simpan</string>
+    <string name="reset">Reset</string>
+    <string name="pilih_simpan">Pilih Simpan</string>
+    <string name="pilih_batal_buat">Pilih Batal Buat</string>
+    <string name="rapat_organisasi">Rapat Organisasi</string>
+    <string name="hari_lagi">1 Hari Lagi</string>
+</resources>
